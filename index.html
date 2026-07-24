@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Samizil-Dev | Full-Stack Developer & CS Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=11" />
+  </head>
+  <body>
+    <!-- ─── CUSTOM CURSOR ─── -->
+    <div class="cursor-ring"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- ══════════════════════════════
+       HEADER
+  ══════════════════════════════ -->
+    <header id="site-header">
+      <a href="#" class="nav-logo">
+        <span class="logo-s">S</span><span class="logo-rest">amizil</span
+        ><span class="logo-dot"></span>
+      </a>
+
+      <ul class="nav-center">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="nav-available">
+        <span class="avail-dot"></span>
+        Available for work
+      </a>
+    </header>
+
+    <!-- ══════════════════════════════
+       HERO
+  ══════════════════════════════ -->
+    <section id="hero" class="grid-bg">
+      <!-- radial glow overlay -->
+      <div class="hero-bg-glow"></div>
+
+      <div class="hero-inner-wrap">
+        <!-- LEFT: text content -->
+        <div class="hero-content">
+          <!-- Eyebrow -->
+          <div class="hero-eyebrow">
+            <span class="eyebrow-line"></span>
+            Full-Stack Developer &nbsp;·&nbsp; CS Student &nbsp;·&nbsp; Builder
+          </div>
+
+          <!-- Heading -->
+          <h1 class="hero-heading">
+            <span class="name">Samizil</span>
+            <span class="dev">Dev</span>
+          </h1>
+
+          <!-- Body -->
+          <p class="hero-body">
+            I build clean, responsive, and user-focused web experiences with
+            <strong>HTML, CSS, JavaScript, Python</strong>,
+            <strong>Django</strong>, <strong>Django REST Framework</strong>, and
+            <strong>PostgreSQL</strong>. Currently studying Computer Science and
+            turning ideas into real products.
+          </p>
+
+          <!-- CTAs -->
+          <div class="hero-cta">
+            <a href="#work" class="btn-red">
+              View Work
+              <svg
+                width="16"
+                height="16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M12 5v14" />
+                <path d="m19 12-7 7-7-7" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn-outline">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- RIGHT: learning card -->
+        <div class="hero-card-wrap">
+          <div class="hero-card-glow"></div>
+          <div class="learning-card">
+            <div class="card-header">
+              <div class="card-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path d="m18 16 4-4-4-4" />
+                  <path d="m6 8-4 4 4 4" />
+                  <path d="m14.5 4-5 16" />
+                </svg>
+              </div>
+              <div>
+                <p class="card-label">Currently learning</p>
+                <p class="card-title">Computer Science</p>
+              </div>
+            </div>
+            <div class="card-tags">
+              <span class="card-tag">HTML</span>
+              <span class="card-tag">CSS</span>
+              <span class="card-tag">JS</span>
+              <span class="card-tag">Python</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- /hero-inner-wrap -->
+
+      <!-- Scroll indicator -->
+      <a href="#skills" class="scroll-indicator" aria-label="Scroll down">
+        <svg
+          width="20"
+          height="20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+        >
+          <path d="M14 4.1 12 6" />
+          <path d="m5.1 8-2.9-.8" />
+          <path d="m6 12-1.9 2" />
+          <path d="M7.2 2.2 8 5.1" />
+          <path
+            d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"
+          />
+        </svg>
+        <span>Scroll</span>
+        <div class="scroll-line-wrap">
+          <div class="scroll-line"></div>
+        </div>
+      </a>
+    </section>
+
+    <!-- ══════════════════════════════
+       SKILLS MARQUEE
+  ══════════════════════════════ -->
+    <section id="skills">
+      <div class="marquee-track">
+        <!-- first set -->
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <rect width="18" height="18" x="3" y="3" rx="2" />
+            <path d="M3 9h18M9 21V9" /></svg
+          >HTML
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+            /></svg
+          >CSS
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path d="m18 16 4-4-4-4" />
+            <path d="m6 8-4 4 4 4" />
+            <path d="m14.5 4-5 16" /></svg
+          >JavaScript
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path d="M12 19h8" />
+            <path d="m4 17 6-6-6-6" /></svg
+          >Python
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <ellipse cx="12" cy="5" rx="9" ry="3" />
+            <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+            <path d="M3 12A9 3 0 0 0 21 12" /></svg
+          >Django
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+            <path d="M2 12h20" /></svg
+          >Django REST Framework
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <ellipse cx="12" cy="5" rx="9" ry="3" />
+            <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+            <path d="M3 12A9 3 0 0 0 21 12" /></svg
+          >PostgreSQL
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"
+            />
+            <path
+              d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"
+            />
+            <path
+              d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"
+            /></svg
+          >React
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M12 20v2M12 2v2M17 20v2M17 2v2M2 12h2M2 17h2M2 7h2M20 12h2M20 17h2M20 7h2M7 20v2M7 2v2"
+            />
+            <rect x="4" y="4" width="16" height="16" rx="2" />
+            <rect x="8" y="8" width="8" height="8" rx="1" /></svg
+          >Git
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+            <path d="M2 12h20" /></svg
+          >REST APIs
+        </div>
+        <!-- duplicate for seamless loop -->
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <rect width="18" height="18" x="3" y="3" rx="2" />
+            <path d="M3 9h18M9 21V9" /></svg
+          >HTML
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+            /></svg
+          >CSS
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path d="m18 16 4-4-4-4" />
+            <path d="m6 8-4 4 4 4" />
+            <path d="m14.5 4-5 16" /></svg
+          >JavaScript
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path d="M12 19h8" />
+            <path d="m4 17 6-6-6-6" /></svg
+          >Python
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <ellipse cx="12" cy="5" rx="9" ry="3" />
+            <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+            <path d="M3 12A9 3 0 0 0 21 12" /></svg
+          >Django
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+            <path d="M2 12h20" /></svg
+          >Django REST Framework
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <ellipse cx="12" cy="5" rx="9" ry="3" />
+            <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+            <path d="M3 12A9 3 0 0 0 21 12" /></svg
+          >PostgreSQL
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"
+            />
+            <path
+              d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"
+            />
+            <path
+              d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"
+            /></svg
+          >React
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M12 20v2M12 2v2M17 20v2M17 2v2M2 12h2M2 17h2M2 7h2M20 12h2M20 17h2M20 7h2M7 20v2M7 2v2"
+            />
+            <rect x="4" y="4" width="16" height="16" rx="2" />
+            <rect x="8" y="8" width="8" height="8" rx="1" /></svg
+          >Git
+        </div>
+        <div class="skill-pill">
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+            <path d="M2 12h20" /></svg
+          >REST APIs
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         ABOUT
+    ══════════════════════════════ -->
+    <section id="about">
+      <div class="section-eyebrow reveal"><span></span>01 — About</div>
+      <div class="about-grid">
+        <!-- left -->
+        <div>
+          <h2 class="about-heading reveal reveal-d1">
+            Developer. <span class="red">Student.</span> Problem Solver.
+          </h2>
+          <div class="about-body reveal reveal-d2">
+            <p>
+              I'm a passionate full-stack developer with a strong foundation in
+              front-end and back-end technologies. My journey started with
+              curiosity about how websites work, and it grew into a deep love
+              for building useful digital products.
+            </p>
+            <p>
+              As a Computer Science student, I combine academic knowledge with
+              hands-on projects. I enjoy writing clean code, designing intuitive
+              interfaces, and learning new tools that help me build better
+              software.
+            </p>
+          </div>
+          <div class="about-stats reveal reveal-d3">
+            <div class="stat-box">
+              <div class="num">5+</div>
+              <div class="lbl">Projects Built</div>
+            </div>
+            <div class="stat-box">
+              <div class="num">3+</div>
+              <div class="lbl">Years Coding</div>
+            </div>
+            <div class="stat-box">
+              <div class="num">CS</div>
+              <div class="lbl">Student</div>
+            </div>
+            <div class="stat-box">
+              <div class="num">100%</div>
+              <div class="lbl">Passion</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- right: staggered skill rows -->
+        <div class="skill-rows reveal reveal-d2">
+          <div class="skill-row">
+            <div class="skill-row-icon">
+              <svg
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <rect width="18" height="18" x="3" y="3" rx="2" />
+                <path d="M3 9h18M9 21V9" />
+              </svg>
+            </div>
+            <div>
+              <div class="skill-row-name">HTML</div>
+              <div class="skill-row-desc">
+                Building semantic, accessible web structures
+              </div>
+            </div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-icon">
+              <svg
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+                />
+              </svg>
+            </div>
+            <div>
+              <div class="skill-row-name">CSS</div>
+              <div class="skill-row-desc">
+                Crafting responsive, visually polished interfaces
+              </div>
+            </div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-icon">
+              <svg
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path d="m18 16 4-4-4-4" />
+                <path d="m6 8-4 4 4 4" />
+                <path d="m14.5 4-5 16" />
+              </svg>
+            </div>
+            <div>
+              <div class="skill-row-name">JavaScript</div>
+              <div class="skill-row-desc">
+                Creating dynamic and interactive web logic
+              </div>
+            </div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-icon">
+              <svg
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path d="M12 19h8" />
+                <path d="m4 17 6-6-6-6" />
+              </svg>
+            </div>
+            <div>
+              <div class="skill-row-name">Python</div>
+              <div class="skill-row-desc">
+                Writing clean, scalable backend and scripting code
+              </div>
+            </div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-icon">
+              <svg
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+                <path d="M3 12A9 3 0 0 0 21 12" />
+              </svg>
+            </div>
+            <div>
+              <div class="skill-row-name">Django</div>
+              <div class="skill-row-desc">
+                Designing robust backends and secure web apps
+              </div>
+            </div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-icon">
+              <svg
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                <path d="M2 12h20" />
+              </svg>
+            </div>
+            <div>
+              <div class="skill-row-name">Django REST Framework</div>
+              <div class="skill-row-desc">
+                Building powerful, well-structured REST APIs
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="work-header">
+        <div>
+          <div class="section-eyebrow reveal">
+            <span></span>02 — Selected Work
+          </div>
+          <h2 class="work-heading reveal reveal-d1">
+            Projects that show my craft.
+          </h2>
+        </div>
+        <a
+          href="https://github.com/SAMUELNNAJI"
+          target="_blank"
+          rel="noopener"
+          class="github-link reveal reveal-d1"
+        >
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836a9.59 9.59 0 0 1 2.504.337c1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.744 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"
+            />
+          </svg>
+          See more on GitHub
+          <svg
+            width="14"
+            height="14"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+            />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="project-grid reveal reveal-d2">
+        <!-- Card 1 -->
+        <div class="project-card">
+          <div class="project-card-top">
+            <div class="project-icon">
+              <svg
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <span class="project-num">01</span>
+          </div>
+          <h3 class="project-title">MY TEACHER CONNECT</h3>
+          <p class="project-desc">
+            A web application that allows teachers to connect with students and
+            parents. and Allow student to book tutors for any course they want.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">Django</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">HTML</span>
+          </div>
+          <a
+            href="https://myteacherconnect.org/"
+            target="_blank"
+            rel="noopener"
+            class="project-link"
+          >
+            View Project
+            <svg
+              width="14"
+              height="14"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+              />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="project-card">
+          <div class="project-card-top">
+            <div class="project-icon">
+              <svg
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <span class="project-num">02</span>
+          </div>
+          <h3 class="project-title">NAIJA ENTERTAINMENT BLOG</h3>
+          <p class="project-desc">
+            A Blogging website that house both music, video, news and
+            instruments for nigeria users to enjoy and be entertained.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">Django</span>
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+          </div>
+          <a
+            href="https://naija-entertainments-blog.onrender.com/"
+            class="project-link"
+          >
+            View Project
+            <svg
+              width="14"
+              height="14"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+              />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="project-card">
+          <div class="project-card-top">
+            <div class="project-icon">
+              <svg
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <span class="project-num">03</span>
+          </div>
+          <h3 class="project-title">VINTNER CORNERS</h3>
+          <p class="project-desc">
+            A clean wine and bear website for ordering luxury wines and also knowing about wine blogs.  
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+          </div>
+          <a href="https://samuelnnaji.github.io/Wine-site/" class="project-link">
+            View Project
+            <svg
+              width="14"
+              height="14"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+              />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+          </a>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         CONTACT
+    ══════════════════════════════ -->
+    <section id="contact">
+      <div class="contact-inner">
+        <div class="section-eyebrow contact-eyebrow reveal">
+          <span></span>03 — Contact<span></span>
+        </div>
+        <h2 class="contact-heading reveal reveal-d1">
+          Let's build something <span class="red">great</span>.
+        </h2>
+        <p class="contact-sub reveal reveal-d2">
+          Have a project in mind or want to collaborate? I'm open to freelance work,<br>
+          internships, and learning opportunities.
+        </p>
+        <div class="contact-actions reveal reveal-d3">
+          <a href="tel:+2348157273063" class="btn-red">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.88 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.79 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            0815 727 3063
+          </a>
+          <a href="mailto:hello@samizil.dev" class="btn-outline">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+            Samizildev@gmail.com
+          </a>
+        </div>
+        <div class="contact-socials reveal reveal-d3">
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub" class="social-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836a9.59 9.59 0 0 1 2.504.337c1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.744 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/nnaji-samuel-1a620637b?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-btn">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect width="4" height="12" x="2" y="9"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </a>
+          <a href="https://facebook.com/SamizilDev" target="_blank" rel="noopener" aria-label="Facebook" class="social-btn">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+          <a href="https://tiktok.com/@samizil.dev" target="_blank" rel="noopener" aria-label="TikTok" class="social-btn">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.16 8.16 0 0 0 4.77 1.52V6.76a4.85 4.85 0 0 1-1-.07z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         FOOTER
+    ══════════════════════════════ -->
+    <footer id="site-footer">
+      <p class="footer-copy">© 2026 Samizil-Dev. Built with passion and code.</p>
+      <a href="#" class="nav-logo footer-logo">
+        <span class="logo-s">S</span><span class="logo-rest">amizil</span><span class="logo-dot"></span>
+      </a>
+    </footer>
+
+    <script src="main.js?v=2"></script>
+  </body>
+</html>
