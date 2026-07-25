@@ -991,9 +991,14 @@ a {
    ALL MOBILE STYLES — max-width: 768px
 ══════════════════════════════ */
 @media (max-width: 768px) {
+  :root {
+    --bg: #04040a;
+    --surface: #080810;
+    --surface-raised: #07080f;
+  }
   /* Header */
   #site-header {
-    padding: 0 8px;
+    padding: 0 11px;
   }
   .nav-center {
     display: none;
@@ -1005,7 +1010,7 @@ a {
     padding-bottom: 0;
   }
   .hero-inner-wrap {
-    padding: 60px 8px 24px;
+    padding: 60px 11px 24px;
   }
   .hero-heading .dev {
     -webkit-text-stroke: 1px var(--red);
@@ -1013,7 +1018,7 @@ a {
 
   /* About */
   #about {
-    padding: 60px 8px;
+    padding: 60px 11px;
   }
   .about-stats {
     grid-template-columns: repeat(2, 1fr);
@@ -1024,7 +1029,7 @@ a {
 
   /* Work */
   #work {
-    padding: 60px 8px;
+    padding: 60px 11px;
   }
   .project-grid {
     grid-template-columns: 1fr;
@@ -1037,7 +1042,7 @@ a {
 
   /* Contact */
   #contact {
-    padding: 80px 8px;
+    padding: 80px 11px;
   }
   .contact-sub br {
     display: none;
@@ -1045,7 +1050,7 @@ a {
 
   /* Footer */
   #site-footer {
-    padding: 16px 8px;
+    padding: 16px 11px;
     flex-direction: column;
     gap: 12px;
     text-align: center;
